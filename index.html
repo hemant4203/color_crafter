@@ -1,0 +1,96 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Color Crafter</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@100..400&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+QLD:wght@100..400&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Gotu&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div id="main">
+            <h1 id="heading">Color Crafter</h1>
+            <div id="parent">
+                <div class="container">
+                    <h1>Font Color</h1>
+                    <div class="change">
+                        <button style="background-color: red;" onclick="color_change('red')"></button>
+                        <button style="background-color: blue;" onclick="color_change('blue')"></button>
+                        <button style="background-color: green;" onclick="color_change('green')"></button>
+                        <button style="background-color: yellow;" onclick="color_change('yellow')"></button>
+                        <button style="background-color: orange;" onclick="color_change('orange')"></button>
+                        <button style="background-color: pink;" onclick="color_change('pink')"></button>
+                        <button style="background-color: violet;" onclick="color_change('violet')"></button>
+                        <button style="background-color: indigo;" onclick="color_change('indigo')"></button>
+                        <button style="background-color: coral;" onclick="color_change('coral')"></button>
+                        <input type="color" oninput="color_change(event.target.value)">
+                    </div>
+                </div>
+                
+                <div class="container">
+                    <h1>Background Color</h1>
+                    <div class="change">
+                        <button style="background-color: red;" onclick="bgcolor_change('red')"></button>
+                        <button style="background-color: blue;" onclick="bgcolor_change('blue')"></button>
+                        <button style="background-color: green;" onclick="bgcolor_change('green')"></button>
+                        <button style="background-color: yellow;" onclick="bgcolor_change('yellow')"></button>
+                        <button style="background-color: orange;" onclick="bgcolor_change('orange')"></button>
+                        <button style="background-color: pink;" onclick="bgcolor_change('pink')"></button>
+                        <button style="background-color: violet;" onclick="bgcolor_change('violet')"></button>
+                        <button style="background-color: indigo;" onclick="bgcolor_change('indigo')"></button>
+                        <button style="background-color: coral;" onclick="bgcolor_change('coral')"></button>
+                        <input type="color" oninput="bgcolor_change(event.target.value)">
+                    </div>
+                </div>
+
+                <div class="container">
+                    <h1>Background Images</h1>
+                    <div class="change">
+                        <button style="background-image: url('bg1.jpg');" onclick="bg_change('bg1.jpg')"></button>
+                        <button style="background-image: url('bg2.jpg');" onclick="bg_change('bg2.jpg')"></button>
+                        <button style="background-image: url('bg3.jpg');" onclick="bg_change('bg3.jpg')"></button>
+                        <button style="background-image: url('bg4.jpg');" onclick="bg_change('bg4.jpg')"></button>
+                        <button style="background-image: url('bg5.jpg');" onclick="bg_change('bg5.jpg')"></button>
+                        <button style="background-image: url('bg6.jpg');" onclick="bg_change('bg6.jpg')"></button>
+                        <button style="background-image: url('bg7.jpg');" onclick="bg_change('bg7.jpg')"></button>
+                        <button style="background-image: url('bg8.jpg');" onclick="bg_change('bg8.jpg')"></button>
+                        <button style="background-image: url('bg9.jpg');" onclick="bg_change('bg9.jpg')"></button>
+                        <button style="background-image: url('bg10.jpg');" onclick="bg_change('bg10.jpg')"></button>
+                    </div>
+                </div>
+
+                <div class="container">
+                    <h1>Font Family</h1>
+                    <div class="changefont">
+                        <h1 style="font-family: Mozilla Headline, sans-serif;" onclick="change_font('Mozilla Headline, sans-serif')">Hey</h1>
+                        <h1 style="font-family: Google Sans Code, monospace;" onclick="change_font('Google Sans Code, monospace')">Hey</h1>
+                        <h1 style="font-family: Playwrite HU, cursive; font-size: 25px;" onclick="change_font('Playwrite HU, cursive')">Hey</h1>
+                        <h1 style="font-family: DM Serif Text, serif;" onclick="change_font('DM Serif Text, serif')">Hey</h1>
+                        <h1 style="font-family: Playwrite AU QLD, cursive; font-size: 25px;" onclick="change_font('Playwrite AU QLD, cursive')">Hey</h1>
+                        <h1 style="font-family: Gotu, sans-serif; font-size: 25px;" onclick="change_font('')">Hey</h1>
+                        <h1 style="font-family: Bangers, system-ui;" onclick="change_font('Bangers, system-ui')">Hey</h1>
+                        <h1 style="font-family: Pinyon Script, cursive;" onclick="change_font('Pinyon Script, cursive')">Hey</h1>
+                        <h1 style="font-family: DynaPuff, system-ui;" onclick="change_font('DynaPuff, system-ui')">Hey</h1>
+                        <h1 style="font-family: Caveat, cursive;" onclick="change_font('Caveat, cursive')">Hey</h1>
+                    </div>
+                </div>
+            </div>
+            <div id="text-editor">
+                <h1 name="" id="text" contenteditable="true">
+                    
+                </h1>
+            </div>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
